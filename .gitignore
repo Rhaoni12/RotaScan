@@ -1,0 +1,22 @@
+# Chaves e senhas (NUNCA subir)
+*.jks
+*.keystore
+keystore.properties
+senha*
+
+# Ambiente local e build
+local.properties
+.gradle/
+build/
+app/build/
+captures/
+.idea/
+*.iml
+.DS_Store
+
+# Scripts auxiliares e dumps
+preparar_release.sh
+painel.sh
+patch_*.py
+remover_premium.py
+projeto_completo*.txt
